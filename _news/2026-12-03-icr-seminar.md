@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2026-12-03 14:00:00+0100
-inline: true
+inline: false
 related_posts: false
 ---
 

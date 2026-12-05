@@ -3,6 +3,38 @@
 Static website for the group of Emmanuelle Bignon at the LPCT (Université de Lorraine & CNRS, Nancy).
 Built with [al-folio](https://github.com/alshedivat/al-folio) and Jekyll, served by GitHub Pages.
 
+## Publishing a change
+
+Every push to `main` rebuilds the site and publishes it in about two minutes.
+
+**From the browser, no tools needed**
+
+1. Open the repository on GitHub.
+2. Open the file you want to change and click the pencil icon.
+3. Commit the change to `main`.
+
+**From your computer**
+
+```bash
+cd ~/Magnolia-AI/opencode_cc_mem/projects/PAREPAIR/website
+git pull                      # take the latest version first
+# ... edit files ...
+git add -A
+git commit -m "what you changed"
+git push
+```
+
+Then open the repository on GitHub and click the **Actions** tab. The run named "Deploy site" must show a green tick. A red cross means the build failed; open the run and read the first error.
+
+**Check before pushing, optional**
+
+```bash
+export PATH="/opt/homebrew/opt/ruby@3.3/bin:$PATH"
+bundle exec jekyll build
+```
+
+A local build that fails will also fail on GitHub.
+
 ## Editing the site
 
 All content is Markdown. You can edit the files directly on GitHub in the browser: open the file, click the pencil icon, commit. The site rebuilds automatically in about two minutes.
