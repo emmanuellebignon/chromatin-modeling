@@ -104,4 +104,4 @@ nav_order: 2
 
 We welcome students and postdocs who want to model chromatin and DNA repair. The group combines method development with biological questions, and works closely with experimental teams.
 
-See [open positions](/open-positions/) for what we look for and how to apply.
+See [open positions]({{ '/open-positions/' | relative_url }}) for what we look for and how to apply.

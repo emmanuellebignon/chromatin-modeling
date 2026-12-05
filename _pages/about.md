@@ -33,4 +33,4 @@ Four themes organise the work:
 
 We also build the analysis tools that these studies need, such as ComPASS for communication pathways in protein–nucleic acid complexes and InterMap for interaction fingerprints in large molecular ensembles.
 
-[Meet the group](/people/), read the [research themes](/research/), or see [open positions](/open-positions/).
+[Meet the group]({{ '/people/' | relative_url }}), read the [research themes]({{ '/research/' | relative_url }}), or see [open positions]({{ '/open-positions/' | relative_url }}).
