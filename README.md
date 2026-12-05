@@ -64,4 +64,4 @@ In the repository settings, set Pages to deploy from the `gh-pages` branch.
 
 The portrait placeholders in `assets/img/` are generated images. Replace them with real photos, and check that each person agrees to appear on the site.
 
-The banner is a rendering of a DNA double helix from Wikimedia Commons (CC0, no attribution required): `DNA-Helix-Rendering_20220603.png`. It was cropped and recoloured to match the site palette.
+The banner is composed from the group's own figures in the ICR seminar deck: the DNA ribbon from the chromatin-compaction figure, and the nucleosome render. Rebuild it with `runs/2026-12-05_banner_figures/compose_banner.py` if you change the artwork.

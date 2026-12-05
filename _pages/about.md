@@ -34,3 +34,9 @@ Four themes organise the work:
 We also build the analysis tools that these studies need, such as ComPASS for communication pathways in protein–nucleic acid complexes and InterMap for interaction fingerprints in large molecular ensembles.
 
 [Meet the group]({{ '/people/' | relative_url }}), read the [research themes]({{ '/research/' | relative_url }}), or see [open positions]({{ '/open-positions/' | relative_url }}).
+
+## Support
+
+The group is funded by the [Agence Nationale de la Recherche (ANR)](https://anr.fr), [INSERM](https://www.inserm.fr) and the [Université de Lorraine](https://www.univ-lorraine.fr).
+
+Calculations run on national resources from [GENCI](https://www.genci.fr) and on the regional [EXPLOR](https://explor.univ-lorraine.fr) cluster.
