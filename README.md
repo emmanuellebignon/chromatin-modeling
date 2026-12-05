@@ -1,0 +1,62 @@
+# Group website
+
+Static website for the group of Emmanuelle Bignon at the LPCT (Université de Lorraine & CNRS, Nancy).
+Built with [al-folio](https://github.com/alshedivat/al-folio) and Jekyll, served by GitHub Pages.
+
+## Editing the site
+
+All content is Markdown. You can edit the files directly on GitHub in the browser: open the file, click the pencil icon, commit. The site rebuilds automatically in about two minutes.
+
+| What you want to change | File |
+|---|---|
+| Site title, description, footer | `_config.yml` |
+| Home page text | `_pages/about.md` |
+| Research themes | `_pages/research.md` |
+| Team members | `_pages/people.md` |
+| Publications | `_bibliography/papers.bib` |
+| News items | `_news/YYYY-MM-DD-title.md` |
+| Email, ORCID, GitHub links | `_data/socials.yml` |
+| Photos | `assets/img/people/` and `assets/img/prof_pic.jpg` |
+
+## Adding a publication
+
+Add a BibTeX entry to `_bibliography/papers.bib`. The publications page regenerates itself.
+To highlight a paper on the home page, add `selected = {true}` to the entry.
+
+## Adding a news item
+
+Create a file in `_news/` named `YYYY-MM-DD-short-title.md`:
+
+```markdown
+---
+layout: post
+date: 2026-12-05 09:00:00+0100
+inline: true
+related_posts: false
+---
+
+One or two sentences about the news.
+```
+
+`inline: true` also shows the item on the home page.
+
+## Preview locally
+
+Requires Ruby 3.3 and ImageMagick (`brew install ruby@3.3 imagemagick`).
+
+```bash
+export PATH="/opt/homebrew/opt/ruby@3.3/bin:$PATH"
+bundle install
+bundle exec jekyll serve
+```
+
+Open <http://localhost:4000/>. The site rebuilds on save.
+
+## Deployment
+
+`.github/workflows/deploy.yml` builds the site and pushes it to the `gh-pages` branch on every push to `main`.
+In the repository settings, set Pages to deploy from the `gh-pages` branch.
+
+## Photo credits
+
+The portrait placeholders in `assets/img/` are generated images. Replace them with real photos, and check that each person agrees to appear on the site.

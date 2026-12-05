@@ -1,0 +1,13 @@
+# this file contains the social media links and usernames of the author
+# the socials will be displayed in the order they are defined here
+# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+
+# Add these when you have the values. Lines starting with "#" are ignored.
+email: emmanuelle.bignon@cnrs.fr
+# scholar_userid: # your Google Scholar ID, the part after "user="
+# github_username: # your GitHub account name
+# linkedin_username: # your LinkedIn handle
+# bluesky_handle: # your Bluesky handle
+
+orcid_id: 0000-0001-9475-5049
+rss_icon: false # comment this line to show the RSS icon
