@@ -2,12 +2,10 @@
 layout: about
 title: home
 permalink: /
+heading: "Bignon's group: modeling DNA compaction and repair"
 subtitle: >
   <a href="https://lpct.cnrs.fr/">Laboratoire de Physique et Chimie Théoriques</a>,
   Université de Lorraine &amp; CNRS, Nancy, France
-
-banner: /assets/img/banner.jpg
-banner_alt: Rendering of a DNA double helix
 
 social: true # includes social icons at the bottom of the page
 
