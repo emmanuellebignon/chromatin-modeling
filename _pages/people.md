@@ -4,7 +4,7 @@ title: people
 permalink: /people/
 description: the group and its collaborators
 nav: true
-nav_order: 2
+nav_order: 1
 ---
 
 ## Group

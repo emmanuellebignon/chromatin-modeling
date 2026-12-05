@@ -4,7 +4,7 @@ title: open positions
 permalink: /open-positions/
 description: join the group
 nav: true
-nav_order: 4
+nav_order: 3
 ---
 
 We are a small computational group. We look for people who enjoy both the chemistry and the code: molecular simulation, statistical mechanics, and the biology of chromatin.
