@@ -10,13 +10,16 @@ All content is Markdown. You can edit the files directly on GitHub in the browse
 | What you want to change | File |
 |---|---|
 | Site title, description, footer | `_config.yml` |
-| Home page text | `_pages/about.md` |
+| Home page text and banner | `_pages/about.md`, `assets/img/banner.jpg` |
 | Research themes | `_pages/research.md` |
 | Team members | `_pages/people.md` |
+| Open positions | `_pages/openings.md` |
 | Publications | `_bibliography/papers.bib` |
 | News items | `_news/YYYY-MM-DD-title.md` |
 | Email, ORCID, GitHub links | `_data/socials.yml` |
-| Photos | `assets/img/people/` and `assets/img/prof_pic.jpg` |
+| Photos | `assets/img/people/` |
+
+The banner is added by `_layouts/about.liquid`, a local copy of the theme layout with one extra block. If you update al-folio, diff this file against the gem version.
 
 ## Adding a publication
 
@@ -60,3 +63,5 @@ In the repository settings, set Pages to deploy from the `gh-pages` branch.
 ## Photo credits
 
 The portrait placeholders in `assets/img/` are generated images. Replace them with real photos, and check that each person agrees to appear on the site.
+
+The banner is a rendering of a DNA double helix from Wikimedia Commons (CC0, no attribution required): `DNA-Helix-Rendering_20220603.png`. It was cropped and recoloured to match the site palette.

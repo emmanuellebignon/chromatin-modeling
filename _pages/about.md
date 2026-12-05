@@ -6,15 +6,9 @@ subtitle: >
   <a href="https://lpct.cnrs.fr/">Laboratoire de Physique et Chimie Théoriques</a>,
   Université de Lorraine &amp; CNRS, Nancy, France
 
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>LPCT, Université de Lorraine &amp; CNRS</p>
-    <p>Nancy, France</p>
+banner: /assets/img/banner.jpg
+banner_alt: Rendering of a DNA double helix
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -38,3 +32,5 @@ Four themes organise the work:
 - **DNA damage and repair.** How lesions form inside nucleosomal DNA, and how repair enzymes recognise them.
 
 We also build the analysis tools that these studies need, such as ComPASS for communication pathways in protein–nucleic acid complexes and InterMap for interaction fingerprints in large molecular ensembles.
+
+[Meet the group](/people/), read the [research themes](/research/), or see [open positions](/open-positions/).
