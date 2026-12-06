@@ -6,4 +6,4 @@ inline: false
 related_posts: false
 ---
 
-Emmanuelle Bignon presented *Exploring DNA compaction and repair by computational approaches* at the ICR seminar on 3 December 2026.
+Emmanuelle Bignon presented *Exploring DNA compaction and repair by computational approaches* at the seminar of the Chimie Théorique team at the ICR on 3 December 2026.
